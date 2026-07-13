@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f1eadf" />
+  <meta name="description" content="A refined, interactive wedding invitation by EverAfter." />
+  <title>Adam & Lina — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <div class="grain" aria-hidden="true"></div>
+
+  <section class="intro" id="intro" aria-label="Open wedding invitation">
+    <div class="intro-ornament" aria-hidden="true">EA</div>
+    <div class="intro-copy">
+      <p class="eyebrow">A private celebration awaits</p>
+      <h1>You are<br><em>invited</em></h1>
+      <div class="intro-divider"><span></span><i>✦</i><span></span></div>
+      <p class="intro-instruction">Tap the sealed envelope to reveal the invitation</p>
+    </div>
+
+    <button class="envelope" id="openInvitation" aria-label="Open invitation">
+      <span class="envelope-shadow"></span>
+      <span class="envelope-back"></span>
+      <span class="invitation-card">
+        <span class="card-monogram">A <i>&</i> L</span>
+        <span class="card-date">18 · 09 · 2026</span>
+      </span>
+      <span class="envelope-flap"></span>
+      <span class="envelope-front"></span>
+      <span class="wax-seal"><b>AL</b><small>18·09·26</small></span>
+    </button>
+    <p class="intro-footer">An EverAfter digital invitation</p>
+  </section>
+
+  <main id="mainContent" aria-hidden="true">
+    <section class="hero panel full-screen" id="home">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=88" alt="Elegant outdoor wedding ceremony" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light">Together with their families</p>
+        <h2>Adam<br><span>&</span> Lina</h2>
+        <p class="hero-date">September 18, 2026 · Amman, Jordan</p>
+        <button class="outline-button" data-scroll="#story">Open our story</button>
+      </div>
+      <div class="scroll-hint">Scroll to celebrate <span>↓</span></div>
+    </section>
+
+    <section class="story panel" id="story">
+      <div class="section-number">01</div>
+      <div class="story-grid">
+        <div class="story-photo reveal">
+          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1200&q=88" alt="Wedding couple holding hands" loading="lazy" />
+          <span class="photo-caption">The beginning of forever</span>
+        </div>
+        <div class="story-copy reveal">
+          <p class="eyebrow">Our story</p>
+          <h3>One beautiful<br><em>yes</em> changed everything.</h3>
+          <p>From a simple first meeting to a lifetime of shared dreams, we are delighted to celebrate the next chapter of our story with the people we love most.</p>
+          <div class="signature">A & L</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="details panel" id="details">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Save the date</p>
+        <h3>Friday, the eighteenth<br>of September</h3>
+        <p class="year">Two thousand twenty-six</p>
+      </div>
+
+      <div class="detail-cards">
+        <article class="detail-card reveal">
+          <span>01</span>
+          <h4>Ceremony</h4>
+          <p>5:00 PM</p>
+          <p>St. George Garden<br>Amman, Jordan</p>
+          <a class="text-link" href="https://maps.google.com/?q=Amman+Jordan" target="_blank" rel="noopener">View location ↗</a>
+        </article>
+        <article class="detail-card dark reveal">
+          <span>02</span>
+          <h4>Reception</h4>
+          <p>7:00 PM</p>
+          <p>The Olive Hall<br>Amman, Jordan</p>
+          <a class="text-link" href="https://maps.google.com/?q=Amman+Jordan" target="_blank" rel="noopener">Get directions ↗</a>
+        </article>
+        <article class="detail-card image-card reveal">
+          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=85" alt="Elegant wedding table setting" loading="lazy" />
+          <div><span>03</span><h4>Dress code</h4><p>Formal · Earth tones</p></div>
+        </article>
+      </div>
+
+      <button class="solid-button reveal" id="calendarButton">Add to calendar</button>
+    </section>
+
+    <section class="gallery panel" id="gallery">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Captured moments</p>
+        <h3>Us, through the years</h3>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall reveal"><img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=900&q=85" alt="Couple walking together" loading="lazy"></button>
+        <button class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85" alt="Engaged couple portrait" loading="lazy"></button>
+        <button class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1529634597503-139d3726fed5?auto=format&fit=crop&w=900&q=85" alt="Wedding rings and flowers" loading="lazy"></button>
+        <button class="gallery-item wide reveal"><img src="https://images.unsplash.com/photo-1460364157752-926555421a7e?auto=format&fit=crop&w=1300&q=85" alt="Couple at sunset" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="rsvp panel" id="rsvp">
+      <div class="rsvp-card reveal">
+        <p class="eyebrow">Kindly reply</p>
+        <h3>Will you join us?</h3>
+        <p>Please respond by August 18, 2026. We cannot wait to celebrate together.</p>
+        <form id="rsvpForm">
+          <div class="field-row">
+            <label>Full name<input required name="name" type="text" placeholder="Your full name"></label>
+            <label>Number of guests<select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+          </div>
+          <fieldset>
+            <legend>Attendance</legend>
+            <label class="choice"><input type="radio" name="attendance" value="Joyfully accepts" required><span>Joyfully accepts</span></label>
+            <label class="choice"><input type="radio" name="attendance" value="Regretfully declines"><span>Regretfully declines</span></label>
+          </fieldset>
+          <label>Message<textarea name="message" rows="4" placeholder="Leave a note for the couple"></textarea></label>
+          <button class="solid-button" type="submit">Send RSVP</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p class="footer-script">See you there</p>
+      <p>Adam & Lina · 18.09.2026</p>
+    </footer>
+
+    <nav class="bottom-bar" id="bottomBar" aria-label="Quick navigation">
+      <button data-scroll="#home" aria-label="Home">⌂<span>Home</span></button>
+      <button data-scroll="#details" aria-label="Details">◇<span>Details</span></button>
+      <a class="whatsapp-action" href="https://wa.me/962797633968?text=Hello%20EverAfter%2C%20I%20would%20like%20to%20order%20a%20wedding%20website" target="_blank" rel="noopener" aria-label="Order a wedding website from EverAfter on WhatsApp">WA</a>
+      <button data-scroll="#gallery" aria-label="Gallery">▧<span>Gallery</span></button>
+      <button data-scroll="#rsvp" aria-label="RSVP">✉<span>RSVP</span></button>
+      <a class="designed-by" href="https://wa.me/962797633968?text=Hello%20EverAfter%2C%20I%20would%20like%20to%20order%20a%20wedding%20website" target="_blank" rel="noopener">Designed by <strong>EverAfter</strong> · Order yours</a>
+    </nav>
+  </main>
+
+  <dialog class="lightbox" id="lightbox">
+    <button id="closeLightbox" aria-label="Close image">×</button>
+    <img id="lightboxImage" alt="Expanded gallery photograph">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
